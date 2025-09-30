@@ -6,3 +6,4 @@ This allows developers to revert to previous versions, understand the history of
 Repositories:
 Projects on GitHub are stored in "repositories," which are essentially folders containing all project files, including code, documentation, and assets.
 Repositories can be public (visible to everyone) or private (restricted to specific collaborators).
+This is the updated version
