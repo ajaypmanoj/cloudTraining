@@ -1,0 +1,8 @@
+GitHub is a web-based platform built around Git, an open-source version control system. It serves as a central hub for developers to store, manage, and collaborate on software projects.
+Key aspects of GitHub:
+Version Control with Git:
+GitHub leverages Git to track and manage changes made to code and other project files over time.
+This allows developers to revert to previous versions, understand the history of changes, and work on different features or bug fixes simultaneously without interfering with the main project.
+Repositories:
+Projects on GitHub are stored in "repositories," which are essentially folders containing all project files, including code, documentation, and assets.
+Repositories can be public (visible to everyone) or private (restricted to specific collaborators).
